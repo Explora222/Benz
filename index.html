@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mercedes-Benz | Luxury Redefined | Drivco Premium</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <h1>MB<span>Lux</span></h1>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#vehicles" class="nav-link">Vehicles</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <picture>
+      <source srcset="Home.jpg" type="image/webp">
+      <img src="Home.jpg" alt="Mercedes-Benz S-Class at Sunset" class="hero-img" loading="lazy">
+    </picture>
+    <div class="hero-content">
+      <h1>Luxury. Performance. <span class="gold">Perfected.</span></h1>
+      <p>Experience the pinnacle of German engineering.</p>
+      <a href="#vehicles" class="btn-primary">Explore Inventory</a>
+    </div>
+  </section>
+
+  <!-- Featured Vehicles -->
+  <section id="vehicles" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured <span class="gold">Vehicles</span></h2>
+      <div class="vehicles-grid">
+        <!-- Car 1 -->
+        <div class="car-card" data-modal="modal1">
+          <img src="Mercedes-Benz GLE.avif" alt="Mercedes GLE" loading="lazy">
+          <div class="car-info">
+            <h3>Mercedes-Benz GLE</h3>
+            <p class="price">R 1,850,000</p>
+            <p>AMG Line • 3.0L • 4MATIC</p>
+            <button class="btn-secondary">View Details</button>
+          </div>
+        </div>
+        <!-- Car 2 -->
+        <div class="car-card" data-modal="modal2">
+          <img src="Mercedes-Benz C-Class.jpg" alt="Mercedes C-Class" loading="lazy">
+          <div class="car-info">
+            <h3>Mercedes-Benz C-Class</h3>
+            <p class="price">R 895,000</p>
+            <p>C200 Avantgarde • Night Package</p>
+            <button class="btn-secondary">View Details</button>
+          </div>
+        </div>
+        <!-- Car 3 -->
+        <div class="car-card" data-modal="modal3">
+          <img src="Mercedes-EQ EQS.jpg" alt="Mercedes EQS" loading="lazy">
+          <div class="car-info">
+            <h3>Mercedes-EQ EQS</h3>
+            <p class="price">R 2,450,000</p>
+            <p>Fully Electric • 523 km Range</p>
+            <button class="btn-secondary">View Details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section bg-dark">
+    <div class="container">
+      <h2 class="section-title">Our <span class="gold">Services</span></h2>
+      <div class="services-grid">
+        <div class="service">
+          <i class="fas fa-car"></i>
+          <h3>Premium Sales</h3>
+          <p>New & certified pre-owned Mercedes-Benz vehicles.</p>
+        </div>
+        <div class="service">
+          <i class="fas fa-tools"></i>
+          <h3>Service Center</h3>
+          <p>Factory-trained technicians with genuine parts.</p>
+        </div>
+        <div class="service">
+          <i class="fas fa-handshake"></i>
+          <h3>Finance Options</h3>
+          <p>Flexible financing & leasing solutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container about-flex">
+      <div class="about-img">
+        <img src="G wagon.jpg" alt="Mercedes Showroom" loading="lazy">
+      </div>
+      <div class="about-text">
+        <h2>Excellence Since 1926</h2>
+        <p>For nearly a century, Mercedes-Benz has defined automotive luxury, innovation, and performance. At MB Lux, we bring that legacy to South Africa with unmatched service and selection.</p>
+        <div class="stats">
+          <div><span class="counter" data-target="150">0</span>+ <br>Vehicles Sold</div>
+          <div><span class="counter" data-target="50">0</span>+ <br>Happy Clients</div>
+          <div><span class="counter" data-target="15">0</span> <br>Years in SA</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section bg-dark">
+    <div class="container">
+      <h2 class="section-title">Get in <span class="gold">Touch</span></h2>
+      <form id="contact-form" class="contact-form">
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <input type="tel" placeholder="Phone" required />
+        <textarea placeholder="Message" rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-flex">
+      <p>Designed by <strong>Shumani Monyai</strong></p>
+      <div class="social">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <p>&copy; 2025 MB Lux. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Modal Structure -->
+  <div class="modal" id="modal1">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img src="https://images.unsplash.com/photo-1606664515524-ed1286054ef5?w=1200&format=webp" alt="GLE Interior">
+      <h3>Mercedes-Benz GLE AMG Line</h3>
+      <p>R 1,850,000 • Available Now</p>
+    </div>
+  </div>
+  <!-- Repeat modal for modal2, modal3 with different images/text -->
+
+  <script src="script.js"></script>
+</body>
+</html>
